@@ -1,6 +1,12 @@
 {
 	"editor.formatOnSave": true,
 	"editor.defaultFormatter": "esbenp.prettier-vscode",
+	"[typescript]": {
+		"editor.defaultFormatter": "esbenp.prettier-vscode"
+	},
+	"[typescriptreact]": {
+		"editor.defaultFormatter": "esbenp.prettier-vscode"
+	},
 	"files.autoSave": "off",
 	"lpubsppop01.autoTimeStamp.momentFormat": "DD-MM-YYYY hh:mm a",
 	"lpubsppop01.autoTimeStamp.modifiedTimeStart": "[lL]ast[ -][mM]odified *(.*): ",
