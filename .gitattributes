@@ -1,0 +1,10 @@
+# For all text files, convert CRLF to LF on commit
+* text=auto eol=lf
+
+# Specific overrides (optional)
+*.ts text eol=lf
+*.tsx text eol=lf
+*.js text eol=lf
+*.json text eol=lf
+*.css text eol=lf
+*.html text eol=lf

@@ -1,0 +1,22 @@
+{
+	"editor.formatOnSave": true,
+	"editor.defaultFormatter": "esbenp.prettier-vscode",
+	"files.autoSave": "off",
+	"lpubsppop01.autoTimeStamp.momentFormat": "DD-MM-YYYY hh:mm a",
+	"lpubsppop01.autoTimeStamp.modifiedTimeStart": "[lL]ast[ -][mM]odified *(.*): ",
+	"todo-tree.general.debug": false,
+	"todo-tree.general.showActivityBarBadge": true,
+	"todo-tree.general.showIconsInsteadOfTagsInStatusBar": true,
+	"todo-tree.general.statusBar": "tags",
+	"todo-tree.highlights.useColourScheme": true,
+	"todo-tree.filtering.useBuiltInExcludes": "none",
+	"todo-tree.tree.disableCompactFolders": false,
+	"todo-tree.tree.expanded": true,
+	"todo-tree.tree.showCountsInTree": true,
+	"todo-tree.filtering.excludeGlobs": ["**/node_modules/*/**", "**/*.svg"],
+	"todo-tree.tree.showBadges": false,
+	"todo-tree.highlights.enabled": true,
+	"prettier.endOfLine": "lf",
+	"files.eol": "\n",
+	"css.lint.unknownAtRules": "ignore"
+}
