@@ -39,6 +39,11 @@ Proveer una interfaz simple para:
 - Clerk para autenticación
 - Consumo de API REST del backend Symfony.
 
+## Capturas de pantalla
+
+![Captura de pantalla 1](./public/image1.png)
+![Captura de pantalla 2](./public/image2.png)
+
 ## Requisitos
 
 - Node.js >= 18

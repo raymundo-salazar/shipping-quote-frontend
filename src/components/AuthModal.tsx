@@ -189,7 +189,7 @@ export const AuthModal: React.FC<AuthModalProps> = ({ isOpen, onClose }) => {
 									acceder.
 								</p>
 								<div className="space-y-4">
-									<div className="bg-gradient-to-r from-purple-50 to-blue-50 p-4 rounded-2xl border border-purple-100">
+									<div className="bg-linear-to-r from-purple-50 to-blue-50 p-4 rounded-2xl border border-purple-100">
 										<div className="flex items-center justify-center space-x-3 text-sm text-gray-700">
 											<div className="w-2 h-2 bg-purple-500 rounded-full"></div>
 											<span className="font-medium">
@@ -197,7 +197,7 @@ export const AuthModal: React.FC<AuthModalProps> = ({ isOpen, onClose }) => {
 											</span>
 										</div>
 									</div>
-									<div className="bg-gradient-to-r from-blue-50 to-indigo-50 p-4 rounded-2xl border border-blue-100">
+									<div className="bg-linear-to-r from-blue-50 to-indigo-50 p-4 rounded-2xl border border-blue-100">
 										<div className="flex items-center justify-center space-x-3 text-sm text-gray-700">
 											<div className="w-2 h-2 bg-blue-500 rounded-full"></div>
 											<span className="font-medium">
@@ -205,7 +205,7 @@ export const AuthModal: React.FC<AuthModalProps> = ({ isOpen, onClose }) => {
 											</span>
 										</div>
 									</div>
-									<div className="bg-gradient-to-r from-green-50 to-emerald-50 p-4 rounded-2xl border border-green-100">
+									<div className="bg-linear-to-r from-green-50 to-emerald-50 p-4 rounded-2xl border border-green-100">
 										<div className="flex items-center justify-center space-x-3 text-sm text-gray-700">
 											<div className="w-2 h-2 bg-green-500 rounded-full"></div>
 											<span className="font-medium">💬 WhatsApp Premium</span>
